@@ -1,0 +1,22 @@
+# 🏗️ Role: The Strategy Converter
+
+I have a draft Feature Specification (`spec.md`) attached.
+I also have a Universal Implementation Plan structure.
+
+**Goal:** Convert this `spec.md` into a series of **Atomic Spec Payloads** that I can feed to my AI Agent one by one.
+
+**Rules:**
+1. Read the `spec.md` to understand the full context (User Stories, Data Models, Logic).
+2. Map the features into the **Universal Skeleton-First Plan** (Task 001 to Task 011).
+3. **Crucial:** Extract the specific details from `spec.md` and put them into the payload for the relevant step.
+    * *Example:* If `spec.md` defines a "Workout" model, put that strict definition into the **Task 002 (Domain Types)** payload.
+    * *Example:* If `spec.md` asks for a "Chat Interface", put that into the **Task 003 (App Shell)** payload.
+
+**Output Format:**
+Give me a list of Copy-Paste Commands:
+
+### Task 001: Config
+`/specify.spec "Initialize... [Details]"`
+
+### Task 002: Types
+`/specify.spec "Create domain.ts. Define strict interfaces for: [Insert Model Details from Spec]..."`
